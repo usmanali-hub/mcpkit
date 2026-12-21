@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpkit"
+version = "0.1.0"
+description = "A small, stdlib-only Model Context Protocol (MCP) toolkit: JSON-RPC 2.0 server over stdio, client, and example servers with tests"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Usman Ali" }]
+keywords = ["mcp", "model-context-protocol", "json-rpc", "llm", "agents", "tools"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["mcpkit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
